@@ -1,4 +1,4 @@
-# 3D Deep Learning for Hybrid Shape Classification
+# A Multi-Modal Approach to 3D Shape Classification: Fusing PointNet and Multi-View Convolutional Neural Networks
 
 This project explores 3D object classification by combining features from 3D point clouds and multi-view 2D renders. The notebooks contain six experiment configurations, a selected best configuration, and the custom 3D-to-2D rendering pipeline.
 
