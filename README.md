@@ -73,15 +73,20 @@ The experiment notebooks use `Python`, `PyTorch`, `TorchVision`, `NumPy`, `trime
 
 ## Tech Stack
 
-- `Python`
-- `PyTorch`
-- `TorchVision`
-- `NumPy`
-- `trimesh`
-- `pyrender`
-- `Pillow`
-- `Matplotlib`
-- `tqdm`
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TorchVision-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="TorchVision" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/trimesh-4A5568?style=for-the-badge" alt="trimesh" />
+<img src="https://img.shields.io/badge/pyrender-6B7280?style=for-the-badge" alt="pyrender" />
+<img src="https://img.shields.io/badge/Pillow-8CAAE6?style=for-the-badge&logo=python&logoColor=white" alt="Pillow" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/tqdm-FFC107?style=for-the-badge" alt="tqdm" />
+
+</div>
 
 ## Acknowledgements
 
