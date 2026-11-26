@@ -49,8 +49,8 @@ In Kaggle notebooks, the experiment configurations use dataset roots such as `/k
 
 The hybrid classifier has two feature-extraction branches:
 
-- **3D:** samples 1,024 points from each mesh, centers and normalizes the point cloud, and extracts features with a PointNet-style network.
-- **2D:** extracts image features using ResNet-18 and aggregates across multiple rendered views.
+- **3D:** samples 1,024 points from each mesh, centers and normalizes the point cloud, and extracts features with a `PointNet`-style network.
+- **2D:** extracts image features using `ResNet-18` and aggregates across multiple rendered views.
 - **Fusion:** concatenates the 3D and 2D features and classifies objects across the 40 ModelNet categories.
 
 Configurations explore variations to the training setup and number of 2D views. See the notebook source for the exact parameters in each experiment. The selected best configuration is Configuration 6.
@@ -61,21 +61,30 @@ Configurations explore variations to the training setup and number of 2D views. 
 
 ## Rendering Pipeline
 
-`3D_to_2D_Render_Pipeline.ipynb` renders 12 turntable views per `.off` mesh at 224 × 224 resolution and saves them in category/split/object folders. The notebook uses `trimesh`, `pyrender`, NumPy, Pillow, and tqdm, and configures EGL for headless rendering. Review its setup cells for the system packages required by your environment.
+`3D_to_2D_Render_Pipeline.ipynb` renders 12 turntable views per `.off` mesh at 224 × 224 resolution and saves them in category/split/object folders. The notebook uses `trimesh`, `pyrender`, `NumPy`, `Pillow`, and `tqdm`, and configures `EGL` for headless rendering. Review its setup cells for the system packages required by your environment.
 
 ## Installation and Usage
 
-The experiment notebooks use Python, PyTorch, TorchVision, NumPy, `trimesh`, Pillow, Matplotlib, and tqdm. A CUDA-enabled GPU is recommended for training; the render pipeline requires a compatible off-screen rendering environment.
+The experiment notebooks use `Python`, `PyTorch`, `TorchVision`, `NumPy`, `trimesh`, `Pillow`, `Matplotlib`, and `tqdm`. A CUDA-enabled GPU is recommended for training; the render pipeline requires a compatible off-screen rendering environment.
 
 1. Download the datasets from the Kaggle links above, or generate renders from ModelNet40 with the included pipeline.
 2. Open `Best_Configuration.ipynb` to run the selected experiment, or choose one of the notebooks under `All_Configurations/` to compare configurations.
 3. Set the dataset paths in the notebook to the location of your data, then run the notebook cells in order.
 
-## References
+## Tech Stack
 
-- Su, H., Maji, S., Kalogerakis, E., & Learned-Miller, E. [Multi-view Convolutional Neural Networks for 3D Shape Recognition](https://arxiv.org/abs/1505.00880).
-- Qi, C. R., Su, H., Mo, K., & Guibas, L. J. [PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation](https://arxiv.org/abs/1612.00593).
+- `Python`
+- `PyTorch`
+- `TorchVision`
+- `NumPy`
+- `trimesh`
+- `pyrender`
+- `Pillow`
+- `Matplotlib`
+- `tqdm`
 
-## License
+## Acknowledgements
 
-No license has been specified for this repository. Dataset, pretrained-weight, and referenced-resource terms are subject to their respective sources.
+- Thanks to Kaggle and dataset providers for making synthetic/real image datasets available.
+- Thanks to the PyTorch ecosystem for deep learning tooling.
+- Thanks to the open-source community for references and troubleshooting resources.
