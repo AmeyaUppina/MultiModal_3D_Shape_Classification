@@ -1,0 +1,14 @@
+# Notebook environment
+jupyter
+
+# Model training and data processing
+matplotlib
+numpy
+Pillow
+torch
+torchvision
+tqdm
+trimesh
+
+# 3D rendering pipeline
+pyrender

@@ -1,0 +1,29 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded datasets and generated renders
+ModelNet40/
+3d-models/
+2d-custom/
+ModelNet40_2D_Custom/
+
+# Training checkpoints and generated outputs
+*.pt
+*.pth
+checkpoints/
+outputs/
+
+# OS metadata
+.DS_Store
